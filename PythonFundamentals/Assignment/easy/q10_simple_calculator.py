@@ -24,12 +24,26 @@
 
 def calculate(a, b, operator):
     # Return the result of a operator b.
+    match operator:
+        case '+':
+            return a+b
+        case '-':
+            return a-b
+        case '*':
+            return a*b
+        case '/':
+            return a/b
     pass
 
 
 class Main:
     def run(self):
         # Accept two numbers and an operator, call calculate, print the result.
+        a=int(input())
+        b=int(input())
+        o=input()
+        ans=calculate(a,b,o)
+        print(ans)
         pass
 
 

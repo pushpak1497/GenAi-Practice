@@ -31,12 +31,16 @@
 
 def print_even_numbers():
     # Print even numbers from 1 to 20, one per line.
+    for i in range(1,21):
+        if(i%2==0):
+            print(i)
     pass
 
 
 class Main:
     def run(self):
         # Call print_even_numbers.
+        print_even_numbers()
         pass
 
 

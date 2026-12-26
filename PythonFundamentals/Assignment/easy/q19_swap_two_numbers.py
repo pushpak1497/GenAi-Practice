@@ -24,12 +24,18 @@
 
 def swap_numbers(a, b):
     # Return the swapped values.
+    return b,a;
     pass
 
 
 class Main:
     def run(self):
         # Accept two integers, call swap_numbers, print the swapped values.
+        a1=int(input())
+        b1=int(input())
+        a,b=swap_numbers(a1,b1)
+        print(f"a = {a}") 
+        print(f"b = {b}") 
         pass
 
 

@@ -23,6 +23,12 @@
 # ============================================================
 
 def largest_of_three(a, b, c):
+    if(a>b and a>c):
+        return a
+    elif(b>a and b>c):
+        return b
+    else:
+        return c
     # Return the largest of the three numbers.
     pass
 
@@ -30,6 +36,11 @@ def largest_of_three(a, b, c):
 class Main:
     def run(self):
         # Accept three integers, call largest_of_three, print the result.
+        a=int(input())
+        b=int(input())
+        c=int(input())
+        ans=largest_of_three(a,b,c);
+        print(f"Largest:{ans}")
         pass
 
 

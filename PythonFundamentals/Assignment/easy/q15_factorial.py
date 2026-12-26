@@ -22,12 +22,19 @@
 
 def factorial(n):
     # Return n factorial.
+    fact=1
+    for i in range(1,n+1):
+        fact*=i
+    return fact
     pass
 
 
 class Main:
     def run(self):
         # Accept n, call factorial, print the result.
+        n=int(input())
+        ans=factorial(n)
+        print(ans)
         pass
 
 

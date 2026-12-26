@@ -22,12 +22,16 @@
 
 def celsius_to_fahrenheit(celsius):
     # Return the Fahrenheit value.
+    return (celsius*(9/5))+32;
     pass
 
 
 class Main:
     def run(self):
         # Accept Celsius, call celsius_to_fahrenheit, print the result.
+        c=int(input())
+        ans=celsius_to_fahrenheit(c)
+        print(f"{ans} F")
         pass
 
 

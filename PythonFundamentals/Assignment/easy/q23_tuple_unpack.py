@@ -23,12 +23,20 @@
 
 def unpack_point(point):
     # Unpack the tuple and return x and y.
+    x,y=point
+    return x,y;
     pass
 
 
 class Main:
     def run(self):
         # Create point = (10, 20), call unpack_point, print x and y.
+        a=int(input())
+        b=int(input())
+        my_tuple=(a,b)
+        x,y=unpack_point(my_tuple)
+        print(f"x = {x}")
+        print(f"y = {y}")
         pass
 
 

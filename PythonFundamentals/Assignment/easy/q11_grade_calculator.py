@@ -22,12 +22,21 @@
 
 def grade(marks):
     # Return Grade A, Grade B, or Fail.
+    if(marks>=90 and marks<100):
+        return 'A'
+    elif(marks>=75 and marks<90):
+        return 'B'
+    else:
+        return 'Fail'
     pass
 
 
 class Main:
     def run(self):
         # Accept marks, call grade, print the result.
+        m=int(input())
+        ans=grade(m)
+        print(f"Grade {ans}")
         pass
 
 

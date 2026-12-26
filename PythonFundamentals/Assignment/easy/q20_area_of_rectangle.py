@@ -23,12 +23,17 @@
 
 def rectangle_area(length, width):
     # Return the area of the rectangle.
+    return length*width;
     pass
 
 
 class Main:
     def run(self):
         # Accept length and width, call rectangle_area, print the result.
+        l=int(input())
+        b=int(input())
+        ans=rectangle_area(l,b)
+        print(f"Area: {ans}")
         pass
 
 

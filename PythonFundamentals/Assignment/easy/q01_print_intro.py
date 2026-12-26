@@ -28,12 +28,18 @@
 
 def print_intro(name, age, goal):
     # Print name, age, and goal in the required format.
+    print(f"Name: {name}")
+    print(f"Age: {age}")
+    print(f"Goal: {goal}")
     pass
 
 
 class Main:
     def run(self):
-        # Create the values and call print_intro.
+        name="Rahul";
+        age=21;
+        goal="Learn Python for GenAI"
+        print_intro(name,age,goal);
         pass
 
 

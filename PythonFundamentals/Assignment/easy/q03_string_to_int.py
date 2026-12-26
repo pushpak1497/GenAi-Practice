@@ -23,12 +23,17 @@
 
 def convert_to_int(value):
     # Convert the string value to int and return it.
+    return int(value);
     pass
 
 
 class Main:
     def run(self):
         # Accept input, call convert_to_int, print the number and its type.
+        a=input();
+        result=convert_to_int(a);
+        print(f"The number is {result}")
+        print(f"Type: {type(result)}");
         pass
 
 

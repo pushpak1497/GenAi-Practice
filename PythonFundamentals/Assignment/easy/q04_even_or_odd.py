@@ -22,12 +22,19 @@
 
 def even_or_odd(n):
     # Return "even" or "odd".
+    if(n%2==0):
+        return "even"
+    else:
+        return "odd"
     pass
 
 
 class Main:
     def run(self):
         # Accept an integer, call even_or_odd, print the result.
+        a=int(input())
+        ans=even_or_odd(a);
+        print(f"{a} is {ans}")
         pass
 
 

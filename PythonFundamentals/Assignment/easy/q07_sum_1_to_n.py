@@ -22,12 +22,18 @@
 
 def sum_1_to_n(n):
     # Return the sum of numbers from 1 to n.
+    sum=0
+    for i in range(1,n+1):
+        sum+=i;
+    print(f"Sum: {sum}")
     pass
 
 
 class Main:
     def run(self):
         # Accept n, call sum_1_to_n, print the result.
+        n=int(input())
+        sum_1_to_n(n);
         pass
 
 

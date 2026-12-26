@@ -22,12 +22,16 @@
 
 def reverse_string(text):
     # Return the reversed string.
+    return text[::-1]
     pass
 
 
 class Main:
     def run(self):
         # Accept a string, call reverse_string, print the result.
+        s=input()
+        ans=reverse_string(s)
+        print(ans)
         pass
 
 

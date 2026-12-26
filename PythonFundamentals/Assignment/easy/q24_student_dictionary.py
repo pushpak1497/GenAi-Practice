@@ -27,17 +27,29 @@
 
 def create_student(name, marks):
     # Return a student dictionary.
+    student={
+        "name":name,
+        "marks":marks
+    }
+    return student
     pass
 
 
 def update_marks(student, marks):
     # Update the marks in the student dictionary and return it.
+    student["updatedMarks"]=marks;
     pass
 
 
 class Main:
     def run(self):
-        # Create the student, print values, update marks, print updated marks.
+        name=input()
+        marks=int(input())
+        student=create_student(name,marks)
+        update_marks(student,91)
+        print(f"Name: {student["name"]}")
+        print(f"Marks: {student["marks"]}")
+        print(f"Updated marks: {student["updatedMarks"]}")
         pass
 
 

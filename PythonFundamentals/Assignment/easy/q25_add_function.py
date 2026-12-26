@@ -23,12 +23,17 @@
 
 def add(a, b):
     # Return the sum of a and b.
+    return a+b
     pass
 
 
 class Main:
     def run(self):
         # Accept two integers, call add, print the result.
+        a=int(input())
+        b=int(input())
+        ans=add(a,b);
+        print(ans)
         pass
 
 

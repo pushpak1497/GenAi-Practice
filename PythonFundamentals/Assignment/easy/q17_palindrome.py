@@ -22,12 +22,19 @@
 
 def is_palindrome(word):
     # Return True if word is a palindrome, otherwise False.
+    if word==word[::-1]:
+        return "palindrome"
+    else:
+        return "False"
     pass
 
 
 class Main:
     def run(self):
         # Accept a word, call is_palindrome, print the result.
+        s=input()
+        ans=is_palindrome(s)
+        print(ans)
         pass
 
 

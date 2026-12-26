@@ -26,12 +26,16 @@
 
 def build_student_list(names):
     # Return a list of student names.
+    return names.split(" ")
     pass
 
 
 class Main:
     def run(self):
         # Accept five names, call build_student_list, print the list.
+        names=input()
+        ans=build_student_list(names)
+        print(ans)
         pass
 
 

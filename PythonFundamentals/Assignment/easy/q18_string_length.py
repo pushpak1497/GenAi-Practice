@@ -22,12 +22,16 @@
 
 def string_length(text):
     # Return the length of text.
+    return len(text)
     pass
 
 
 class Main:
     def run(self):
         # Accept a string, call string_length, print the result.
+        s=input()
+        ans=string_length(s)
+        print(f"Length: {ans}")
         pass
 
 

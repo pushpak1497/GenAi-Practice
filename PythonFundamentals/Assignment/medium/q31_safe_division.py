@@ -30,6 +30,17 @@ def safe_divide(a, b):
 class Main:
     def run(self):
         # Accept two numbers, call safe_divide, handle errors, always print Program completed.
+        try:
+            a=int(input());
+            b=int(input());
+            ans=a/b
+            print(ans);
+        except ValueError:
+            print("enter valid integers")
+        except ZeroDivisionError:
+            print("Cannot divide by zero")
+        finally:
+            print("program completed")
         pass
 
 

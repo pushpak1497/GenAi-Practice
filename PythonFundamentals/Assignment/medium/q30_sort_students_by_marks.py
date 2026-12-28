@@ -30,12 +30,20 @@
 
 def sort_students_by_marks(students):
     # Return students sorted by marks from highest to lowest.
+    return students.sort(key=lambda student:student["marks"])
     pass
 
 
 class Main:
     def run(self):
         # Create the given student list, call sort_students_by_marks, print the result.
+        students = [
+            {"name": "Rahul", "marks": 78},
+            {"name": "Amit", "marks": 91},
+            {"name": "Karan", "marks": 85},
+        ]
+        sort_students_by_marks(students)
+        print(students)
         pass
 
 

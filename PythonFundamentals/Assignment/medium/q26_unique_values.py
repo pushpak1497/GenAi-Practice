@@ -21,6 +21,7 @@
 # ============================================================
 
 def unique_values(numbers):
+    return [*set(numbers)]
     # Return unique values, keeping the first occurrence of each number.
     pass
 
@@ -28,6 +29,10 @@ def unique_values(numbers):
 class Main:
     def run(self):
         # Accept space-separated integers, call unique_values, print the list.
+        n=input().split()
+        ans=unique_values(n)
+        ans=list(map(int,ans))
+        print(ans)
         pass
 
 

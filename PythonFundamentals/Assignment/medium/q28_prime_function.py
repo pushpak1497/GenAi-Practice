@@ -22,12 +22,22 @@
 
 def is_prime(n):
     # Return True if n is prime, otherwise False.
+    for i in range(2,n):
+        if n%i==0:
+            return False
+    return True
     pass
 
 
 class Main:
     def run(self):
         # Accept an integer, call is_prime, print Prime or Not prime.
+        n=int(input())
+        ans=is_prime(n)
+        if ans:
+            print("Prime")
+        else:
+            print("Not Prime")
         pass
 
 

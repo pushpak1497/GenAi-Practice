@@ -24,16 +24,22 @@
 class Student:
     def __init__(self, name, age):
         # Store name and age.
+        self.name=name;
+        self.age=age;
         pass
 
     def introduce(self):
         # Print the student name and age.
+        print(f"My name is {self.name}")
+        print(f"My age is {self.age}")
         pass
 
 
 class Main:
     def run(self):
         # Create Student("Rahul", 21) and call introduce().
+        student1=Student("Rahul",21)
+        Student.introduce(student1)
         pass
 
 

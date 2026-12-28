@@ -22,17 +22,22 @@
 
 def write_notes(path, text):
     # Write text into the file at path.
+    with open(path,"w") as file:
+        file.write(text)
     pass
 
 
 def read_notes(path):
-    # Read and return the file contents.
+    with open(path,"r") as file:
+            print(file.read())
     pass
 
 
 class Main:
     def run(self):
         # Write Learning Python to notes.txt, then read and print it.
+        write_notes("notes.txt","Learning Python")
+        read_notes("notes.txt")
         pass
 
 

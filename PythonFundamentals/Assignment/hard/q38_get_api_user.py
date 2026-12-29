@@ -20,15 +20,22 @@
 # 2. The Main class below
 #
 # ============================================================
-
+import requests
 def fetch_user(url):
     # Send a GET request and return the response.
+    response=requests.get(url)
+    return response
     pass
 
 
 class Main:
     def run(self):
         # Call fetch_user, print the status code and the user's name.
+        url="https://jsonplaceholder.typicode.com/users/1"
+        ans=fetch_user(url)
+        print(f"Status: {ans.status_code}")
+        ans=ans.json()
+        print(f"Name: {ans["name"]}")
         pass
 
 

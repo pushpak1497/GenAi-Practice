@@ -24,16 +24,27 @@
 # 2. The Main class below
 #
 # ============================================================
-
+import json
 def load_config(path):
     # Read config.json and return the dictionary.
     # If the file is missing, handle the error.
+    with open(path,"r") as file:
+        data=file.read()
+    return data
     pass
 
 
 class Main:
     def run(self):
         # Call load_config and print the model name, or the missing-file message.
+        try:
+            data=load_config("config.json")
+        except FileNotFoundError:
+            print("Config file not found")
+        else:
+            data=json.loads(data)
+            print(data)
+            
         pass
 
 

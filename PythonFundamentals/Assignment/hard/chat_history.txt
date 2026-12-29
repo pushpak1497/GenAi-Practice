@@ -1,0 +1,8 @@
+You: hello
+Bot: Hello! How can I help you?
+You: python
+Bot: Python is a programming language.
+You: java
+Bot: Sorry, I don't understand that.
+You: bye
+Bot: Goodbye! Have a great day.

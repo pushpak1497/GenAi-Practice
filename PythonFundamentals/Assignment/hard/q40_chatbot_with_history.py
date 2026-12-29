@@ -33,19 +33,39 @@
 # ============================================================
 
 def chatbot_response(user_input):
-    # Return the chatbot reply for user_input.
+    if "hello" in user_input.lower():
+        return "Hello! How can I help you?"
+    elif "python" in user_input.lower():
+        return "Python is a programming language."
+    elif "bye" in user_input.lower():
+        return "Goodbye! Have a great day."
+    else:
+        return "Sorry, I don't understand that."
     pass
 
 
 def save_history(path, user_input, bot_reply):
     # Append the user message and bot reply to the history file.
-    pass
+    with open(path, "a") as file:
+        file.write(f"You: {user_input}\n")
+        file.write(f"Bot: {bot_reply}\n")
 
 
 class Main:
     def run(self):
         # Run the chatbot loop and save every turn to chat_history.txt.
-        pass
+        print("Welcome to Python Chatbot!")
+        print("Type 'bye' to exit.")
+
+        while True:
+            user_input = input("you: ")
+            ans = chatbot_response(user_input)
+            print(f"bot: {ans}")
+            save_history("chat_history.txt", user_input, ans)
+
+            if "bye" in user_input.lower():
+                break
+            
 
 
 if __name__ == "__main__":

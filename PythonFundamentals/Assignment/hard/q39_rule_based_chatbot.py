@@ -34,12 +34,31 @@
 
 def chatbot_response(user_input):
     # Return the chatbot reply for user_input.
+    if "hello" in user_input.lower():
+        return "Hello! How can I help you?"
+    elif "python" in user_input.lower():
+        return "Python is a programming language."
+    elif "bye" in user_input.lower():
+        return "Goodbye! Have a great day."
+    else:
+        return "Sorry, I don't understand that."
+
+    
+    
     pass
 
 
 class Main:
     def run(self):
         # Print the welcome lines, loop until bye, print each bot reply.
+        print("Welcome to Python Chatbot!")
+        print("Type 'bye' to exit.")
+        while True:
+            user_input=input("You: ")
+            ans=chatbot_response(user_input)
+            print(f"bot: {ans}")
+            if user_input=="bye":
+                break;
         pass
 
 

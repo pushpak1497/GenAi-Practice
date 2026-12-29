@@ -24,18 +24,23 @@
 class Person:
     def __init__(self, name):
         # Store name.
+        self.name=name
         pass
 
 
 class Student(Person):
     def __init__(self, name, course):
+        super().__init__(name)
+        self.course=course
         # Store name using Person and store course.
         pass
-
+    
 
 class Main:
     def run(self):
         # Create Student("Rahul", "GenAI") and print name and course.
+        s1=Student("Rahul","GenAI")
+        print(s1.name,s1.course)
         pass
 
 
